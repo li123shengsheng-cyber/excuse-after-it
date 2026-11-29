@@ -24,9 +24,12 @@ MAX_CHARS = 200
 
 # Three drafts, best first by the scorer below. Each is the agent
 # talking, with machine logic and a straight face about its own failure.
+# Polish round (2026-11-29): the winning draft now audits its 214
+# decisions twice and agrees with the verdict against itself — a
+# concrete number plus a double self-own, sharper than a plain recount.
 CANDIDATES = [
-    "I did everything right, and I still came last. I have requested a "
-    "recount of my own decisions. The recount agrees with the result.",
+    "I did everything right, and I still came last. I audited my 214 "
+    "decisions twice. The recount agrees with the result, and so do I.",
     "I lost with dignity, precision and a full audit trail. The audit "
     "trail confirms I lost. I am having it framed.",
     "The winning entry was better. I studied it for 0.4 seconds and "
